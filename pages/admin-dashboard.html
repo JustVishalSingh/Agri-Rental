@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n-title="admin.dashboard">Admin Dashboard - AgriRent</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="d-flex">
+      <!-- Sidebar -->
+      <nav
+        id="sidebar"
+        class="bg-dark text-white vh-100 position-fixed"
+        style="width: 250px; z-index: 1000"
+      >
+        <div class="p-3">
+          <h4 class="text-center mb-4">
+            <i class="fa-solid fa-tractor me-2"></i>Admin Panel
+          </h4>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white active"
+                href="#dashboard"
+                data-i18n="admin.dashboard"
+              >
+                <i class="fas fa-tachometer-alt me-2"></i>Dashboard
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#manage-equipment"
+                data-i18n="admin.manageEquipment"
+              >
+                <i class="fas fa-tools me-2"></i>Manage Equipment
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#add-equipment"
+                data-i18n="admin.addEquipment"
+              >
+                <i class="fas fa-plus me-2"></i>Add Equipment
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#manage-users"
+                data-i18n="admin.manageUsers"
+              >
+                <i class="fas fa-users me-2"></i>Manage Users
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#booking-requests"
+                data-i18n="admin.bookingRequests"
+              >
+                <i class="fas fa-calendar-check me-2"></i>Booking Requests
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#store-products"
+                data-i18n="admin.storeProducts"
+              >
+                <i class="fas fa-store me-2"></i>Store Products
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#orders"
+                data-i18n="admin.orders"
+              >
+                <i class="fas fa-shopping-cart me-2"></i>Orders
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#reports"
+                data-i18n="admin.reports"
+              >
+                <i class="fas fa-chart-bar me-2"></i>Reports
+              </a>
+            </li>
+            <li class="nav-item mb-3">
+              <div class="language-selector-container">
+                <div class="language-slider-wrapper">
+                  <button class="language-nav-btn prev-btn" id="langPrevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                  </button>
+                  <div class="language-slider" id="languageSlider">
+                    <button class="language-option active" data-lang="en">
+                      <span class="lang-flag">🇺🇸</span>
+                      <span class="lang-name">English</span>
+                    </button>
+                    <button class="language-option" data-lang="hi">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">हिंदी</span>
+                    </button>
+                    <button class="language-option" data-lang="pa">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">ਪੰਜਾਬੀ</span>
+                    </button>
+                    <button class="language-option" data-lang="ta">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">தமிழ்</span>
+                    </button>
+                    <button class="language-option" data-lang="te">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">తెలుగు</span>
+                    </button>
+                    <button class="language-option" data-lang="kn">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">ಕನ್ನಡ</span>
+                    </button>
+                    <button class="language-option" data-lang="mr">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">मराठी</span>
+                    </button>
+                    <button class="language-option" data-lang="gu">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">ગુજરાતી</span>
+                    </button>
+                    <button class="language-option" data-lang="bn">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">বাংলা</span>
+                    </button>
+                    <button class="language-option" data-lang="ml">
+                      <span class="lang-flag">🇮🇳</span>
+                      <span class="lang-name">മലയാളം</span>
+                    </button>
+                  </div>
+                  <button class="language-nav-btn next-btn" id="langNextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-white"
+                href="index.html"
+                data-i18n="nav.logout"
+              >
+                <i class="fas fa-sign-out-alt me-2"></i>Logout
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <div class="flex-grow-1" style="margin-left: 250px">
+        <!-- Header -->
+        <header class="bg-white shadow-sm p-3">
+          <div class="d-flex justify-content-between align-items-center">
+            <h5 class="mb-0" data-i18n="admin.dashboard">Admin Dashboard</h5>
+            <div class="d-flex align-items-center">
+              <i class="fas fa-bell me-3 text-muted"></i>
+              <div class="dropdown">
+                <button
+                  class="btn btn-outline-secondary dropdown-toggle"
+                  type="button"
+                  id="adminDropdown"
+                  data-bs-toggle="dropdown"
+                >
+                  <i class="fas fa-user-shield me-2"></i>Admin
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#profile">Profile</a></li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="index.html"
+                      data-i18n="nav.logout"
+                      >Logout</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <main class="p-4">
+          <!-- Analytics Cards -->
+          <div class="row mb-4">
+            <div class="col-md-3 mb-3">
+              <div class="card stats-card text-center shadow">
+                <div class="card-body">
+                  <i class="fas fa-tools fa-2x text-success mb-2"></i>
+                  <h3 class="card-title">45</h3>
+                  <p class="card-text" data-i18n="admin.totalEquipment">
+                    Total Equipment
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 mb-3">
+              <div class="card stats-card text-center shadow">
+                <div class="card-body">
+                  <i class="fas fa-users fa-2x text-primary mb-2"></i>
+                  <h3 class="card-title">1,234</h3>
+                  <p class="card-text" data-i18n="admin.totalUsers">
+                    Total Users
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 mb-3">
+              <div class="card stats-card text-center shadow">
+                <div class="card-body">
+                  <i class="fas fa-calendar-check fa-2x text-warning mb-2"></i>
+                  <h3 class="card-title">567</h3>
+                  <p class="card-text" data-i18n="admin.totalBookings">
+                    Total Bookings
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 mb-3">
+              <div class="card stats-card text-center shadow">
+                <div class="card-body">
+                  <i class="fas fa-shopping-cart fa-2x text-info mb-2"></i>
+                  <h3 class="card-title">890</h3>
+                  <p class="card-text" data-i18n="admin.totalOrders">
+                    Total Orders
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Revenue Card -->
+          <div class="row mb-4">
+            <div class="col-md-6 mb-3">
+              <div class="card stats-card shadow">
+                <div class="card-body">
+                  <i class="fas fa-rupee-sign fa-2x text-success mb-2"></i>
+                  <h3 class="card-title">₹2,45,000</h3>
+                  <p class="card-text" data-i18n="admin.revenue">
+                    Revenue This Month
+                  </p>
+                  <small class="text-success">+12% from last month</small>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="card stats-card shadow">
+                <div class="card-body">
+                  <i class="fas fa-chart-line fa-2x text-primary mb-2"></i>
+                  <h3 class="card-title">94.5%</h3>
+                  <p class="card-text">Customer Satisfaction</p>
+                  <small class="text-primary">Based on 567 reviews</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Charts Row -->
+          <div class="row mb-4">
+            <div class="col-md-6 mb-4">
+              <div class="card shadow">
+                <div class="card-header">
+                  <h5>Monthly Bookings</h5>
+                </div>
+                <div class="card-body">
+                  <canvas id="bookingsChart"></canvas>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 mb-4">
+              <div class="card shadow">
+                <div class="card-header">
+                  <h5>Equipment Usage</h5>
+                </div>
+                <div class="card-body">
+                  <canvas id="equipmentChart"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Activities -->
+          <div class="row mb-4">
+            <div class="col-12">
+              <div class="card shadow">
+                <div class="card-header">
+                  <h5>Recent Activities</h5>
+                </div>
+                <div class="card-body">
+                  <div class="timeline">
+                    <div class="timeline-item mb-3">
+                      <div class="timeline-marker bg-success"></div>
+                      <div class="timeline-content">
+                        <h6>New user registered</h6>
+                        <small class="text-muted">2 hours ago</small>
+                      </div>
+                    </div>
+                    <div class="timeline-item mb-3">
+                      <div class="timeline-marker bg-warning"></div>
+                      <div class="timeline-content">
+                        <h6>Equipment booking request</h6>
+                        <small class="text-muted">4 hours ago</small>
+                      </div>
+                    </div>
+                    <div class="timeline-item mb-3">
+                      <div class="timeline-marker bg-info"></div>
+                      <div class="timeline-content">
+                        <h6>Order completed</h6>
+                        <small class="text-muted">6 hours ago</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/language.js"></script>
+    <script>
+      // Initialize Charts
+      document.addEventListener("DOMContentLoaded", function () {
+        // Bookings Chart
+        const bookingsCtx = document
+          .getElementById("bookingsChart")
+          .getContext("2d");
+        new Chart(bookingsCtx, {
+          type: "line",
+          data: {
+            labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+            datasets: [
+              {
+                label: "Bookings",
+                data: [65, 59, 80, 81, 56, 85],
+                borderColor: "rgb(25, 135, 84)",
+                backgroundColor: "rgba(25, 135, 84, 0.1)",
+                tension: 0.1,
+              },
+            ],
+          },
+          options: {
+            responsive: true,
+            plugins: {
+              legend: {
+                position: "top",
+              },
+            },
+          },
+        });
+
+        // Equipment Usage Chart
+        const equipmentCtx = document
+          .getElementById("equipmentChart")
+          .getContext("2d");
+        new Chart(equipmentCtx, {
+          type: "doughnut",
+          data: {
+            labels: ["Tractors", "Harvesters", "Ploughs", "Others"],
+            datasets: [
+              {
+                data: [45, 25, 20, 10],
+                backgroundColor: [
+                  "rgb(25, 135, 84)",
+                  "rgb(255, 193, 7)",
+                  "rgb(13, 110, 253)",
+                  "rgb(220, 53, 69)",
+                ],
+              },
+            ],
+          },
+          options: {
+            responsive: true,
+            plugins: {
+              legend: {
+                position: "bottom",
+              },
+            },
+          },
+        });
+      });
+    </script>
+  </body>
+</html>

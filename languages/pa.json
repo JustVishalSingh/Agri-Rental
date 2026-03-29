@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "ਘਰ",
+    "equipment": "ਸਾਜ਼ੋ-ਸਾਮਾਨ",
+    "login": "ਲੌਗਇਨ",
+    "register": "ਰਜਿਸਟਰ",
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "rentEquipment": "ਸਾਜ਼ੋ-ਸਾਮਾਨ ਕਿਰਾਏ 'ਤੇ ਲਵੋ",
+    "myBookings": "ਮੇਰੀਆਂ ਬੁਕਿੰਗਾਂ",
+    "nearbyStores": "ਨਜ਼ਦੀਕੀ ਖੇਤੀਬਾੜੀ ਦੁਕਾਨਾਂ",
+    "myOrders": "ਮੇਰੇ ਆਰਡਰ",
+    "profile": "ਪ੍ਰੋਫਾਈਲ",
+    "language": "ਭਾਸ਼ਾ",
+    "logout": "ਲੌਗਆਉਟ"
+  },
+  "hero": {
+    "title": "ਖੇਤੀਬਾੜੀ ਸਾਜ਼ੋ-ਸਾਮਾਨ ਆਸਾਨੀ ਨਾਲ ਕਿਰਾਏ 'ਤੇ ਲਵੋ",
+    "subtitle": "ਟਰੈਕਟਰ | ਹਾਰਵੈਸਟਰ | ਪਲਾਉ | ਸੀਡਰ",
+    "exploreBtn": "ਸਾਜ਼ੋ-ਸਾਮਾਨ ਦੇਖੋ"
+  },
+  "login": {
+    "title": "ਅਗਰੀਰੈਂਟ ਵਿੱਚ ਲੌਗਇਨ ਕਰੋ",
+    "userLogin": "ਯੂਜ਼ਰ ਵਜੋਂ ਲੌਗਇਨ",
+    "adminLogin": "ਐਡਮਿਨ ਵਜੋਂ ਲੌਗਇਨ",
+    "email": "ਈਮੇਲ",
+    "password": "ਪਾਸਵਰਡ",
+    "loginBtn": "ਲੌਗਇਨ",
+    "noAccount": "ਖਾਤਾ ਨਹੀਂ ਹੈ?",
+    "registerLink": "ਇੱਥੇ ਰਜਿਸਟਰ ਕਰੋ"
+  },
+  "dashboard": {
+    "welcome": "ਵਾਪਸ ਸਵਾਗਤ ਹੈ",
+    "totalRentals": "ਕੁੱਲ ਕਿਰਾਏ",
+    "activeBookings": "ਸਰਗਰਮ ਬੁਕਿੰਗਾਂ",
+    "completedBookings": "ਪੂਰੀਆਂ ਹੋਈਆਂ ਬੁਕਿੰਗਾਂ",
+    "recentBookings": "ਹਾਲੀਆ ਬੁਕਿੰਗਾਂ",
+    "equipment": "ਸਾਜ਼ੋ-ਸਾਮਾਨ",
+    "startDate": "ਸ਼ੁਰੂਆਤੀ ਮਿਤੀ",
+    "endDate": "ਅੰਤਿਮ ਮਿਤੀ",
+    "status": "ਸਥਿਤੀ",
+    "action": "ਕਾਰਵਾਈ",
+    "view": "ਦੇਖੋ",
+    "bookNow": "ਹੁਣ ਬੁਕ ਕਰੋ"
+  },
+  "booking": {
+    "selectEquipment": "ਸਾਜ਼ੋ-ਸਾਮਾਨ ਚੁਣੋ",
+    "selectLocation": "ਸਥਾਨ ਚੁਣੋ",
+    "selectDateTime": "ਮਿਤੀ ਅਤੇ ਸਮਾਂ ਚੁਣੋ",
+    "confirmBooking": "ਬੁਕਿੰਗ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+    "thankYou": "ਤੁਹਾਡੀ ਬੁਕਿੰਗ ਲਈ ਧੰਨਵਾਦ।",
+    "connecting": "ਅਸੀਂ ਤੁਹਾਨੂੰ ਤੁਹਾਡੇ ਇਲਾਕੇ ਦੇ ਨਜ਼ਦੀਕੀ ਸਾਜ਼ੋ-ਸਾਮਾਨ ਪ੍ਰਦਾਤਾ ਜਾਂ ਡਰਾਈਵਰ ਨਾਲ ਜੋੜ ਰਹੇ ਹਾਂ।",
+    "contacted": "ਤੁਹਾਨੂੰ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਸੰਪਰਕ ਕੀਤਾ ਜਾਵੇਗਾ।",
+    "pending": "ਬਕਾਇਆ",
+    "confirmed": "ਪੁਸ਼ਟੀ ਹੋਈ",
+    "driverAssigned": "ਡਰਾਈਵਰ ਨਿਰਧਾਰਤ",
+    "completed": "ਪੂਰਾ ਹੋਇਆ"
+  },
+  "location": {
+    "state": "ਰਾਜ",
+    "district": "ਜ਼ਿਲ੍ਹਾ",
+    "village": "ਗਾਂਵ / ਸ਼ਹਿਰ",
+    "available": "ਤੁਹਾਡੇ ਇਲਾਕੇ ਵਿੱਚ ਸਾਜ਼ੋ-ਸਾਮਾਨ ਉਪਲਬਧ ਹੈ",
+    "unavailable": "ਇਸ ਵੇਲੇ ਤੁਹਾਡੇ ਸਥਾਨ 'ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।"
+  },
+  "store": {
+    "nearbyStores": "ਨਜ਼ਦੀਕੀ ਖੇਤੀਬਾੜੀ ਦੁਕਾਨਾਂ",
+    "distance": "ਦੂਰੀ",
+    "price": "ਕੀਮਤ",
+    "rating": "ਰੇਟਿੰਗ",
+    "orderNow": "ਹੁਣ ਆਰਡਰ ਕਰੋ"
+  },
+  "order": {
+    "addToCart": "ਕਾਰਟ ਵਿੱਚ ਪਾਓ",
+    "checkout": "ਚੈਕਆਉਟ",
+    "confirmOrder": "ਆਰਡਰ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+    "orderPlaced": "ਤੁਹਾਡਾ ਆਰਡਰ ਸਫਲਤਾਪੂਰਵਕ ਪਲੇਸ ਹੋ ਗਿਆ ਹੈ।",
+    "deliverSoon": "ਸਾਡੀ ਪਾਰਟਨਰ ਦੁਕਾਨ ਤੁਹਾਡਾ ਪ੍ਰੋਡਕਟ ਜਲਦੀ ਹੀ ਡਿਲੀਵਰ ਕਰੇਗੀ।"
+  },
+  "admin": {
+    "dashboard": "ਐਡਮਿਨ ਡੈਸ਼ਬੋਰਡ",
+    "manageEquipment": "ਸਾਜ਼ੋ-ਸਾਮਾਨ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
+    "addEquipment": "ਸਾਜ਼ੋ-ਸਾਮਾਨ ਸ਼ਾਮਲ ਕਰੋ",
+    "manageUsers": "ਯੂਜ਼ਰਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
+    "bookingRequests": "ਬੁਕਿੰਗ ਰਿਕਵੈਸਟਾਂ",
+    "storeProducts": "ਦੁਕਾਨ ਦੇ ਪ੍ਰੋਡਕਟਸ",
+    "orders": "ਆਰਡਰ",
+    "reports": "ਰਿਪੋਰਟਾਂ",
+    "totalEquipment": "ਕੁੱਲ ਸਾਜ਼ੋ-ਸਾਮਾਨ",
+    "totalUsers": "ਕੁੱਲ ਯੂਜ਼ਰ",
+    "totalBookings": "ਕੁੱਲ ਬੁਕਿੰਗਾਂ",
+    "totalOrders": "ਕੁੱਲ ਆਰਡਰ",
+    "revenue": "ਰੇਵੇਨਿਊ"
+  }
+}

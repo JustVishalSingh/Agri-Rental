@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n-title="nav.nearbyStores">
+      Nearby Agriculture Stores - AgriRent
+    </title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="d-flex">
+      <!-- Sidebar -->
+      <nav
+        id="sidebar"
+        class="bg-success text-white vh-100 position-fixed"
+        style="width: 250px; z-index: 1000"
+      >
+        <div class="p-3">
+          <h4 class="text-center mb-4">
+            <i class="fa-solid fa-tractor me-2"></i>AgriRent
+          </h4>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="user-dashboard.html"
+                data-i18n="nav.dashboard"
+              >
+                <i class="fas fa-tachometer-alt me-2"></i>Dashboard
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="equipment.html"
+                data-i18n="nav.rentEquipment"
+              >
+                <i class="fas fa-tools me-2"></i>Rent Equipment
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#bookings"
+                data-i18n="nav.myBookings"
+              >
+                <i class="fas fa-calendar-check me-2"></i>My Bookings
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white active"
+                href="nearby-store.html"
+                data-i18n="nav.nearbyStores"
+              >
+                <i class="fas fa-store me-2"></i>Nearby Agriculture Stores
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#orders"
+                data-i18n="nav.myOrders"
+              >
+                <i class="fas fa-shopping-cart me-2"></i>My Orders
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#profile"
+                data-i18n="nav.profile"
+              >
+                <i class="fas fa-user me-2"></i>Profile
+              </a>
+            </li>
+            <li class="nav-item mb-3">
+              <select
+                id="languageSwitcher"
+                class="form-select bg-success text-white border-white"
+              >
+                <option value="en">English</option>
+                <option value="hi">हिंदी</option>
+                <option value="ta">தமிழ்</option>
+              </select>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-white"
+                href="index.html"
+                data-i18n="nav.logout"
+              >
+                <i class="fas fa-sign-out-alt me-2"></i>Logout
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <div class="flex-grow-1" style="margin-left: 250px">
+        <!-- Header -->
+        <header class="bg-white shadow-sm p-3">
+          <div class="d-flex justify-content-between align-items-center">
+            <h5 class="mb-0" data-i18n="nav.nearbyStores">
+              Nearby Agriculture Stores
+            </h5>
+            <div class="d-flex align-items-center">
+              <i class="fas fa-bell me-3 text-muted"></i>
+              <div class="dropdown">
+                <button
+                  class="btn btn-outline-secondary dropdown-toggle"
+                  type="button"
+                  id="userDropdown"
+                  data-bs-toggle="dropdown"
+                >
+                  <i class="fas fa-user me-2"></i>John Doe
+                </button>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#profile"
+                      data-i18n="nav.profile"
+                      >Profile</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="index.html"
+                      data-i18n="nav.logout"
+                      >Logout</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Store Content -->
+        <main class="p-4">
+          <!-- Location Selector -->
+          <div class="row mb-4">
+            <div class="col-12">
+              <div class="card shadow">
+                <div class="card-body">
+                  <h5 class="card-title mb-3">Select Your Location</h5>
+                  <div class="row">
+                    <div class="col-md-4 mb-3">
+                      <select class="form-select" id="stateSelect">
+                        <option value="" data-i18n="location.state">
+                          Select State
+                        </option>
+                        <option value="punjab">Punjab</option>
+                        <option value="haryana">Haryana</option>
+                        <option value="rajasthan">Rajasthan</option>
+                      </select>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                      <select class="form-select" id="districtSelect">
+                        <option value="" data-i18n="location.district">
+                          Select District
+                        </option>
+                        <option value="patiala">Patiala</option>
+                        <option value="ludhiana">Ludhiana</option>
+                        <option value="amritsar">Amritsar</option>
+                      </select>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                      <select class="form-select" id="villageSelect">
+                        <option value="" data-i18n="location.village">
+                          Select Village/City
+                        </option>
+                        <option value="patiala-city">Patiala City</option>
+                        <option value="rajpura">Rajpura</option>
+                        <option value="nabha">Nabha</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div
+                    id="availabilityMessage"
+                    class="alert alert-success mt-3"
+                    style="display: none"
+                  >
+                    <i class="fas fa-check-circle me-2"></i>
+                    <span data-i18n="location.available"
+                      >Equipment available in your area</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Store Cards -->
+          <div class="row">
+            <!-- Seeds Store -->
+            <div class="col-md-4 mb-4">
+              <div class="card store-card shadow">
+                <div class="card-body text-center">
+                  <i class="fas fa-seedling fa-3x text-success mb-3"></i>
+                  <h5 class="card-title">Krishi Seeds Store</h5>
+                  <div class="mb-2">
+                    <i class="fas fa-map-marker-alt text-muted me-1"></i>
+                    <span data-i18n="store.distance">2.5 km away</span>
+                  </div>
+                  <div class="mb-3">
+                    <span class="badge bg-success me-2">Seeds</span>
+                    <span class="badge bg-success">Fertilizers</span>
+                  </div>
+                  <div class="rating mb-3">
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star-half-alt text-warning"></i>
+                    <span class="ms-2">4.5</span>
+                  </div>
+                  <p class="text-muted small mb-3">
+                    Wheat, Rice, Cotton seeds available
+                  </p>
+                  <button
+                    class="btn btn-success w-100"
+                    data-i18n="store.orderNow"
+                  >
+                    <i class="fas fa-shopping-cart me-2"></i>Order Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pesticides Store -->
+            <div class="col-md-4 mb-4">
+              <div class="card store-card shadow">
+                <div class="card-body text-center">
+                  <i class="fas fa-spray-can fa-3x text-danger mb-3"></i>
+                  <h5 class="card-title">Agro Chemicals Hub</h5>
+                  <div class="mb-2">
+                    <i class="fas fa-map-marker-alt text-muted me-1"></i>
+                    <span data-i18n="store.distance">3.2 km away</span>
+                  </div>
+                  <div class="mb-3">
+                    <span class="badge bg-danger me-2">Pesticides</span>
+                    <span class="badge bg-danger">Herbicides</span>
+                  </div>
+                  <div class="rating mb-3">
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <span class="ms-2">5.0</span>
+                  </div>
+                  <p class="text-muted small mb-3">
+                    All types of crop protection products
+                  </p>
+                  <button
+                    class="btn btn-success w-100"
+                    data-i18n="store.orderNow"
+                  >
+                    <i class="fas fa-shopping-cart me-2"></i>Order Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tools Store -->
+            <div class="col-md-4 mb-4">
+              <div class="card store-card shadow">
+                <div class="card-body text-center">
+                  <i class="fas fa-wrench fa-3x text-primary mb-3"></i>
+                  <h5 class="card-title">Farm Tools Depot</h5>
+                  <div class="mb-2">
+                    <i class="fas fa-map-marker-alt text-muted me-1"></i>
+                    <span data-i18n="store.distance">4.1 km away</span>
+                  </div>
+                  <div class="mb-3">
+                    <span class="badge bg-primary me-2">Tools</span>
+                    <span class="badge bg-primary">Equipment</span>
+                  </div>
+                  <div class="rating mb-3">
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="far fa-star text-warning"></i>
+                    <span class="ms-2">4.0</span>
+                  </div>
+                  <p class="text-muted small mb-3">
+                    Farming tools and small equipment
+                  </p>
+                  <button
+                    class="btn btn-success w-100"
+                    data-i18n="store.orderNow"
+                  >
+                    <i class="fas fa-shopping-cart me-2"></i>Order Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Modal -->
+          <div class="modal fade" id="orderModal" tabindex="-1">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title">Place Order</h5>
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                  ></button>
+                </div>
+                <div class="modal-body">
+                  <form id="orderForm">
+                    <div class="mb-3">
+                      <label class="form-label">Product</label>
+                      <select class="form-select" id="productSelect" required>
+                        <option value="">Select Product</option>
+                        <option value="wheat-seeds">
+                          Wheat Seeds (₹500/kg)
+                        </option>
+                        <option value="rice-seeds">Rice Seeds (₹600/kg)</option>
+                        <option value="fertilizer">
+                          NPK Fertilizer (₹800/bag)
+                        </option>
+                        <option value="pesticide">
+                          Pesticide (₹1200/liter)
+                        </option>
+                      </select>
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">Quantity</label>
+                      <input
+                        type="number"
+                        class="form-control"
+                        id="quantity"
+                        min="1"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label class="form-label">Delivery Address</label>
+                      <textarea
+                        class="form-control"
+                        id="address"
+                        rows="3"
+                        required
+                      ></textarea>
+                    </div>
+                  </form>
+                </div>
+                <div class="modal-footer">
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-success"
+                    id="confirmOrder"
+                  >
+                    Confirm Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/language.js"></script>
+    <script>
+      // Location selection logic
+      document.addEventListener("DOMContentLoaded", function () {
+        const stateSelect = document.getElementById("stateSelect");
+        const districtSelect = document.getElementById("districtSelect");
+        const villageSelect = document.getElementById("villageSelect");
+        const availabilityMessage = document.getElementById(
+          "availabilityMessage",
+        );
+
+        function checkAvailability() {
+          if (
+            stateSelect.value &&
+            districtSelect.value &&
+            villageSelect.value
+          ) {
+            availabilityMessage.style.display = "block";
+          } else {
+            availabilityMessage.style.display = "none";
+          }
+        }
+
+        stateSelect.addEventListener("change", checkAvailability);
+        districtSelect.addEventListener("change", checkAvailability);
+        villageSelect.addEventListener("change", checkAvailability);
+
+        // Order functionality
+        document.querySelectorAll(".store-card .btn").forEach((btn) => {
+          btn.addEventListener("click", function () {
+            const modal = new bootstrap.Modal(
+              document.getElementById("orderModal"),
+            );
+            modal.show();
+          });
+        });
+
+        document
+          .getElementById("confirmOrder")
+          .addEventListener("click", function () {
+            const product = document.getElementById("productSelect").value;
+            const quantity = document.getElementById("quantity").value;
+            const address = document.getElementById("address").value;
+
+            if (product && quantity && address) {
+              alert(
+                "Order placed successfully! Our partner store will deliver your product soon.",
+              );
+              bootstrap.Modal.getInstance(
+                document.getElementById("orderModal"),
+              ).hide();
+              document.getElementById("orderForm").reset();
+            } else {
+              alert("Please fill all fields");
+            }
+          });
+      });
+    </script>
+  </body>
+</html>

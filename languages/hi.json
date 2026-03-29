@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "home": "होम",
+    "equipment": "उपकरण",
+    "login": "लॉगिन",
+    "register": "रजिस्टर",
+    "dashboard": "डैशबोर्ड",
+    "rentEquipment": "उपकरण किराए पर लें",
+    "myBookings": "मेरी बुकिंग",
+    "nearbyStores": "नजदीकी कृषि स्टोर",
+    "myOrders": "मेरे ऑर्डर",
+    "profile": "प्रोफाइल",
+    "language": "भाषा",
+    "logout": "लॉगआउट"
+  },
+  "hero": {
+    "title": "कृषि उपकरण आसानी से किराए पर लें",
+    "subtitle": "ट्रैक्टर | हार्वेस्टर | हल | सीडर",
+    "exploreBtn": "उपकरण देखें"
+  },
+  "login": {
+    "title": "अग्रीरेंट में आपका स्वागत है",
+    "subtitle": "जारी रखने के लिए अपना लॉगिन प्रकार चुनें",
+    "userLogin": "उपयोगकर्ता के रूप में लॉगिन",
+    "adminLogin": "व्यवस्थापक के रूप में लॉगिन",
+    "userDesc": "अपने डैशबोर्ड तक पहुंचें, बुकिंग प्रबंधित करें, और स्थानीय प्रदाताओं से उपकरण किराए पर लें।",
+    "adminDesc": "उपकरण इन्वेंटरी प्रबंधित करें, बुकिंग की निगरानी करें, और प्लेटफॉर्म संचालन की देखरेख करें।",
+    "continueAsUser": "उपयोगकर्ता के रूप में जारी रखें",
+    "continueAsAdmin": "व्यवस्थापक के रूप में जारी रखें",
+    "back": "वापस",
+    "email": "ईमेल पता",
+    "password": "पासवर्ड",
+    "emailPlaceholder": "अपना ईमेल पता दर्ज करें",
+    "passwordPlaceholder": "अपना पासवर्ड दर्ज करें",
+    "rememberMe": "मुझे याद रखें",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "loginBtn": "लॉगिन",
+    "noAccount": "खाता नहीं है?",
+    "registerLink": "खाता बनाएं"
+  },
+  "dashboard": {
+    "welcome": "वापसी पर स्वागत है",
+    "totalRentals": "कुल किराया",
+    "activeBookings": "सक्रिय बुकिंग",
+    "completedBookings": "पूर्ण बुकिंग",
+    "recentBookings": "हाल की बुकिंग",
+    "equipment": "उपकरण",
+    "startDate": "प्रारंभ तिथि",
+    "endDate": "अंतिम तिथि",
+    "status": "स्थिति",
+    "action": "कार्रवाई",
+    "view": "देखें",
+    "bookNow": "अभी बुक करें"
+  },
+  "booking": {
+    "selectEquipment": "उपकरण चुनें",
+    "selectLocation": "स्थान चुनें",
+    "selectDateTime": "तिथि और समय चुनें",
+    "confirmBooking": "बुकिंग की पुष्टि करें",
+    "thankYou": "आपकी बुकिंग के लिए धन्यवाद।",
+    "connecting": "हम आपको आपके क्षेत्र के नजदीकी उपकरण प्रदाता या ड्राइवर से जोड़ रहे हैं।",
+    "contacted": "आपसे कुछ मिनटों में संपर्क किया जाएगा।",
+    "pending": "लंबित",
+    "confirmed": "पुष्टि",
+    "driverAssigned": "ड्राइवर नियुक्त",
+    "completed": "पूर्ण"
+  },
+  "location": {
+    "state": "राज्य",
+    "district": "जिला",
+    "village": "गाँव / शहर",
+    "available": "आपके क्षेत्र में उपकरण उपलब्ध",
+    "unavailable": "वर्तमान में आपके स्थान पर अनुपलब्ध।"
+  },
+  "store": {
+    "nearbyStores": "नजदीकी कृषि स्टोर",
+    "distance": "दूरी",
+    "price": "मूल्य",
+    "rating": "रेटिंग",
+    "orderNow": "अभी ऑर्डर करें"
+  },
+  "order": {
+    "addToCart": "कार्ट में जोड़ें",
+    "checkout": "चेकआउट",
+    "confirmOrder": "ऑर्डर की पुष्टि करें",
+    "orderPlaced": "आपका ऑर्डर सफलतापूर्वक रखा गया है।",
+    "deliverSoon": "हमारा पार्टनर स्टोर जल्द ही आपका उत्पाद डिलीवर करेगा।"
+  },
+  "admin": {
+    "dashboard": "एडमिन डैशबोर्ड",
+    "manageEquipment": "उपकरण प्रबंधित करें",
+    "addEquipment": "उपकरण जोड़ें",
+    "manageUsers": "उपयोगकर्ता प्रबंधित करें",
+    "bookingRequests": "बुकिंग अनुरोध",
+    "storeProducts": "स्टोर उत्पाद",
+    "orders": "ऑर्डर",
+    "reports": "रिपोर्ट",
+    "totalEquipment": "कुल उपकरण",
+    "totalUsers": "कुल उपयोगकर्ता",
+    "totalBookings": "कुल बुकिंग",
+    "totalOrders": "कुल ऑर्डर",
+    "revenue": "राजस्व"
+  }
+}

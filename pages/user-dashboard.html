@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n-title="nav.dashboard">User Dashboard - AgriRent</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="d-flex">
+      <!-- Sidebar -->
+      <nav
+        id="sidebar"
+        class="bg-success text-white vh-100 position-fixed"
+        style="width: 250px; z-index: 1000"
+      >
+        <div class="p-3">
+          <h4 class="text-center mb-4">
+            <i class="fa-solid fa-tractor me-2"></i>AgriRent
+          </h4>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white active"
+                href="#dashboard"
+                data-i18n="nav.dashboard"
+              >
+                <i class="fas fa-tachometer-alt me-2"></i>Dashboard
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="equipment.html"
+                data-i18n="nav.rentEquipment"
+              >
+                <i class="fas fa-tools me-2"></i>Rent Equipment
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#bookings"
+                data-i18n="nav.myBookings"
+              >
+                <i class="fas fa-calendar-check me-2"></i>My Bookings
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="nearby-store.html"
+                data-i18n="nav.nearbyStores"
+              >
+                <i class="fas fa-store me-2"></i>Nearby Agriculture Stores
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#orders"
+                data-i18n="nav.myOrders"
+              >
+                <i class="fas fa-shopping-cart me-2"></i>My Orders
+              </a>
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link text-white"
+                href="#profile"
+                data-i18n="nav.profile"
+              >
+                <i class="fas fa-user me-2"></i>Profile
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link text-white"
+                href="index.html"
+                data-i18n="nav.logout"
+              >
+                <i class="fas fa-sign-out-alt me-2"></i>Logout
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <div class="flex-grow-1" style="margin-left: 250px">
+        <!-- Header -->
+        <header class="bg-white shadow-sm p-3">
+          <div class="d-flex justify-content-between align-items-center">
+            <h5 class="mb-0" data-i18n="nav.dashboard">User Dashboard</h5>
+            <div class="d-flex align-items-center">
+              <i class="fas fa-bell me-3 text-muted"></i>
+              <div class="dropdown">
+                <button
+                  class="btn btn-outline-secondary dropdown-toggle"
+                  type="button"
+                  id="userDropdown"
+                  data-bs-toggle="dropdown"
+                >
+                  <i class="fas fa-user me-2"></i>John Doe
+                </button>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="#profile"
+                      data-i18n="nav.profile"
+                      >Profile</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="index.html"
+                      data-i18n="nav.logout"
+                      >Logout</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <main class="p-4">
+          <!-- Welcome Card -->
+          <div class="row mb-4">
+            <div class="col-12">
+              <div class="card bg-success text-white shadow">
+                <div class="card-body">
+                  <h4 class="card-title" data-i18n="dashboard.welcome">
+                    Welcome back, John!
+                  </h4>
+                  <p class="card-text">
+                    Manage your equipment rentals and bookings from here.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Statistics Cards -->
+          <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+              <div class="card stats-card text-center shadow">
+                <div class="card-body">
+                  <i class="fas fa-tools fa-2x text-success mb-2"></i>
+                  <h3 class="card-title">12</h3>
+                  <p class="card-text" data-i18n="dashboard.totalRentals">
+                    Total Rentals
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3">
+              <div class="card stats-card text-center shadow">
+                <div class="card-body">
+                  <i class="fas fa-clock fa-2x text-warning mb-2"></i>
+                  <h3 class="card-title">3</h3>
+                  <p class="card-text" data-i18n="dashboard.activeBookings">
+                    Active Bookings
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3">
+              <div class="card stats-card text-center shadow">
+                <div class="card-body">
+                  <i class="fas fa-check-circle fa-2x text-info mb-2"></i>
+                  <h3 class="card-title">9</h3>
+                  <p class="card-text" data-i18n="dashboard.completedBookings">
+                    Completed Bookings
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Equipment Recommendations -->
+          <div class="row mb-4">
+            <div class="col-12">
+              <h5 class="mb-3">Recommended Equipment</h5>
+              <div class="row">
+                <div class="col-md-4 mb-3">
+                  <div class="card equipment-card shadow">
+                    <img
+                      src="../images/tractor.jpeg"
+                      class="card-img-top"
+                      alt="Tractor"
+                    />
+                    <div class="card-body">
+                      <h6 class="card-title">Mahindra Tractor</h6>
+                      <p class="card-text">
+                        Powerful tractor for all farming needs.
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="text-success fw-bold">₹500/day</span>
+                        <a
+                          href="booking.html"
+                          class="btn btn-success btn-sm"
+                          data-i18n="dashboard.bookNow"
+                          >Book Now</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <div class="card equipment-card shadow">
+                    <img
+                      src="../images/harvester.jpeg"
+                      class="card-img-top"
+                      alt="Harvester"
+                    />
+                    <div class="card-body">
+                      <h6 class="card-title">Combine Harvester</h6>
+                      <p class="card-text">
+                        Efficient harvesting for wheat and rice.
+                      </p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="text-success fw-bold">₹800/day</span>
+                        <a
+                          href="booking.html"
+                          class="btn btn-success btn-sm"
+                          data-i18n="dashboard.bookNow"
+                          >Book Now</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <div class="card equipment-card shadow">
+                    <img
+                      src="../images/plough.jpeg"
+                      class="card-img-top"
+                      alt="Plough"
+                    />
+                    <div class="card-body">
+                      <h6 class="card-title">Rotavator</h6>
+                      <p class="card-text">Perfect for soil preparation.</p>
+                      <div
+                        class="d-flex justify-content-between align-items-center"
+                      >
+                        <span class="text-success fw-bold">₹300/day</span>
+                        <a
+                          href="booking.html"
+                          class="btn btn-success btn-sm"
+                          data-i18n="dashboard.bookNow"
+                          >Book Now</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Bookings Table -->
+          <div class="row mb-4">
+            <div class="col-12">
+              <div class="card shadow">
+                <div class="card-header">
+                  <h5 data-i18n="dashboard.recentBookings">Recent Bookings</h5>
+                </div>
+                <div class="card-body">
+                  <div class="table-responsive">
+                    <table class="table table-striped">
+                      <thead>
+                        <tr>
+                          <th data-i18n="dashboard.equipment">Equipment</th>
+                          <th data-i18n="dashboard.startDate">Start Date</th>
+                          <th data-i18n="dashboard.endDate">End Date</th>
+                          <th data-i18n="dashboard.status">Status</th>
+                          <th data-i18n="dashboard.action">Action</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Mahindra Tractor</td>
+                          <td>2024-01-15</td>
+                          <td>2024-01-20</td>
+                          <td>
+                            <span
+                              class="badge bg-success"
+                              data-i18n="booking.completed"
+                              >Completed</span
+                            >
+                          </td>
+                          <td>
+                            <a
+                              href="#"
+                              class="btn btn-sm btn-outline-primary"
+                              data-i18n="dashboard.view"
+                              >View</a
+                            >
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>Combine Harvester</td>
+                          <td>2024-01-22</td>
+                          <td>2024-01-25</td>
+                          <td>
+                            <span
+                              class="badge bg-warning"
+                              data-i18n="booking.confirmed"
+                              >Confirmed</span
+                            >
+                          </td>
+                          <td>
+                            <a
+                              href="#"
+                              class="btn btn-sm btn-outline-primary"
+                              data-i18n="dashboard.view"
+                              >View</a
+                            >
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>Rotavator</td>
+                          <td>2024-01-28</td>
+                          <td>2024-01-30</td>
+                          <td>
+                            <span
+                              class="badge bg-info"
+                              data-i18n="booking.driverAssigned"
+                              >Driver Assigned</span
+                            >
+                          </td>
+                          <td>
+                            <a
+                              href="#"
+                              class="btn btn-sm btn-outline-primary"
+                              data-i18n="dashboard.view"
+                              >View</a
+                            >
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/script.js"></script>
+  </body>
+</html>

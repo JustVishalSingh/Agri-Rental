@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "হোম",
+    "equipment": "সরঞ্জাম",
+    "login": "লগইন",
+    "register": "রেজিস্টার",
+    "dashboard": "ড্যাশবোর্ড",
+    "rentEquipment": "সরঞ্জাম ভাড়া নিন",
+    "myBookings": "আমার বুকিং",
+    "nearbyStores": "কাছাকাছি কৃষি দোকান",
+    "myOrders": "আমার অর্ডার",
+    "profile": "প্রোফাইল",
+    "language": "ভাষা",
+    "logout": "লগআউট"
+  },
+  "hero": {
+    "title": "কৃষি সরঞ্জাম সহজে ভাড়া নিন",
+    "subtitle": "ট্রাক্টর | হারভেস্টার | প্লাউ | সীডার",
+    "exploreBtn": "সরঞ্জাম অন্বেষণ করুন"
+  },
+  "login": {
+    "title": "অগ্রিরেন্টে লগইন করুন",
+    "userLogin": "ব্যবহারকারী হিসেবে লগইন",
+    "adminLogin": "অ্যাডমিন হিসেবে লগইন",
+    "email": "ইমেইল",
+    "password": "পাসওয়ার্ড",
+    "loginBtn": "লগইন",
+    "noAccount": "অ্যাকাউন্ট নেই?",
+    "registerLink": "এখানে রেজিস্টার করুন"
+  },
+  "dashboard": {
+    "welcome": "আবার স্বাগতম",
+    "totalRentals": "মোট ভাড়া",
+    "activeBookings": "সক্রিয় বুকিং",
+    "completedBookings": "সম্পন্ন বুকিং",
+    "recentBookings": "সাম্প্রতিক বুকিং",
+    "equipment": "সরঞ্জাম",
+    "startDate": "শুরু তারিখ",
+    "endDate": "শেষ তারিখ",
+    "status": "অবস্থা",
+    "action": "কর্ম",
+    "view": "দেখুন",
+    "bookNow": "এখন বুক করুন"
+  },
+  "booking": {
+    "selectEquipment": "সরঞ্জাম নির্বাচন করুন",
+    "selectLocation": "অবস্থান নির্বাচন করুন",
+    "selectDateTime": "তারিখ এবং সময় নির্বাচন করুন",
+    "confirmBooking": "বুকিং নিশ্চিত করুন",
+    "thankYou": "আপনার বুকিংয়ের জন্য ধন্যবাদ.",
+    "connecting": "আমরা আপনাকে আপনার এলাকার কাছাকাছি সরঞ্জাম সরবরাহকারী বা ড্রাইভারের সাথে সংযোগ করছি।",
+    "contacted": "কয়েক মিনিটের মধ্যে আপনার সাথে যোগাযোগ করা হবে।",
+    "pending": "মুলতুবি",
+    "confirmed": "নিশ্চিত",
+    "driverAssigned": "ড্রাইভার নিযুক্ত",
+    "completed": "সম্পন্ন"
+  },
+  "location": {
+    "state": "রাজ্য",
+    "district": "জেলা",
+    "village": "গ্রাম / শহর",
+    "available": "আপনার এলাকায় সরঞ্জাম উপলব্ধ",
+    "unavailable": "বর্তমানে আপনার অবস্থানে উপলব্ধ নয়."
+  },
+  "store": {
+    "nearbyStores": "কাছাকাছি কৃষি দোকান",
+    "distance": "দূরত্ব",
+    "price": "মূল্য",
+    "rating": "রেটিং",
+    "orderNow": "এখন অর্ডার করুন"
+  },
+  "order": {
+    "addToCart": "কার্টে যোগ করুন",
+    "checkout": "চেকআউট",
+    "confirmOrder": "অর্ডার নিশ্চিত করুন",
+    "orderPlaced": "আপনার অর্ডার সফলভাবে রাখা হয়েছে.",
+    "deliverSoon": "আমাদের পার্টনার দোকান শীঘ্রই আপনার পণ্য ডেলিভারি করবে."
+  },
+  "admin": {
+    "dashboard": "অ্যাডমিন ড্যাশবোর্ড",
+    "manageEquipment": "সরঞ্জাম পরিচালনা করুন",
+    "addEquipment": "সরঞ্জাম যোগ করুন",
+    "manageUsers": "ব্যবহারকারী পরিচালনা করুন",
+    "bookingRequests": "বুকিং অনুরোধ",
+    "storeProducts": "দোকান পণ্য",
+    "orders": "অর্ডার",
+    "reports": "রিপোর্ট",
+    "totalEquipment": "মোট সরঞ্জাম",
+    "totalUsers": "মোট ব্যবহারকারী",
+    "totalBookings": "মোট বুকিং",
+    "totalOrders": "মোট অর্ডার",
+    "revenue": "রাজস্ব"
+  }
+}

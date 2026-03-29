@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "मुख्यपृष्ठ",
+    "equipment": "साधने",
+    "login": "लॉगिन",
+    "register": "नोंदणी",
+    "dashboard": "डॅशबोर्ड",
+    "rentEquipment": "साधने भाड्याने घ्या",
+    "myBookings": "माझ्या बुकिंग",
+    "nearbyStores": "जवळच्या कृषी दुकाने",
+    "myOrders": "माझे ऑर्डर",
+    "profile": "प्रोफाइल",
+    "language": "भाषा",
+    "logout": "लॉगआउट"
+  },
+  "hero": {
+    "title": "कृषी साधने सहजपणे भाड्याने घ्या",
+    "subtitle": "ट्रॅक्टर | हार्वेस्टर | प्लाऊ | सीडर",
+    "exploreBtn": "साधने एक्सप्लोर करा"
+  },
+  "login": {
+    "title": "अग्रीरेंटमध्ये लॉगिन करा",
+    "userLogin": "वापरकर्ता म्हणून लॉगिन",
+    "adminLogin": "प्रशासक म्हणून लॉगिन",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "loginBtn": "लॉगिन",
+    "noAccount": "खाते नाही?",
+    "registerLink": "येथे नोंदणी करा"
+  },
+  "dashboard": {
+    "welcome": "परत स्वागत",
+    "totalRentals": "एकूण भाडे",
+    "activeBookings": "सक्रिय बुकिंग",
+    "completedBookings": "पूर्ण झालेल्या बुकिंग",
+    "recentBookings": "अलीकडील बुकिंग",
+    "equipment": "साधने",
+    "startDate": "सुरुवातीची तारीख",
+    "endDate": "शेवटची तारीख",
+    "status": "स्थिती",
+    "action": "कृती",
+    "view": "पहा",
+    "bookNow": "आता बुक करा"
+  },
+  "booking": {
+    "selectEquipment": "साधने निवडा",
+    "selectLocation": "स्थान निवडा",
+    "selectDateTime": "तारीख आणि वेळ निवडा",
+    "confirmBooking": "बुकिंगची पुष्टी करा",
+    "thankYou": "तुमच्या बुकिंगसाठी धन्यवाद.",
+    "connecting": "आम्ही तुम्हाला तुमच्या परिसरातील जवळच्या साधन पुरवठादार किंवा चालकाशी जोडत आहोत.",
+    "contacted": "काही मिनिटांत तुम्हाला संपर्क साधला जाईल.",
+    "pending": "प्रलंबित",
+    "confirmed": "पुष्टी झाली",
+    "driverAssigned": "चालक नियुक्त",
+    "completed": "पूर्ण झाले"
+  },
+  "location": {
+    "state": "राज्य",
+    "district": "जिल्हा",
+    "village": "गाव / शहर",
+    "available": "तुमच्या परिसरात साधने उपलब्ध आहेत",
+    "unavailable": "सध्या तुमच्या स्थानावर उपलब्ध नाही."
+  },
+  "store": {
+    "nearbyStores": "जवळच्या कृषी दुकाने",
+    "distance": "अंतर",
+    "price": "किंमत",
+    "rating": "रेटिंग",
+    "orderNow": "आता ऑर्डर करा"
+  },
+  "order": {
+    "addToCart": "कार्टमध्ये जोडा",
+    "checkout": "चेकआउट",
+    "confirmOrder": "ऑर्डरची पुष्टी करा",
+    "orderPlaced": "तुमचा ऑर्डर यशस्वीरित्या दिला गेला आहे.",
+    "deliverSoon": "आमचा भागीदार दुकान तुमचा उत्पादन लवकरच वितरित करेल."
+  },
+  "admin": {
+    "dashboard": "प्रशासक डॅशबोर्ड",
+    "manageEquipment": "साधने व्यवस्थापित करा",
+    "addEquipment": "साधने जोडा",
+    "manageUsers": "वापरकर्ते व्यवस्थापित करा",
+    "bookingRequests": "बुकिंग विनंत्या",
+    "storeProducts": "दुकान उत्पादने",
+    "orders": "ऑर्डर",
+    "reports": "अहवाल",
+    "totalEquipment": "एकूण साधने",
+    "totalUsers": "एकूण वापरकर्ते",
+    "totalBookings": "एकूण बुकिंग",
+    "totalOrders": "एकूण ऑर्डर",
+    "revenue": "महसूल"
+  }
+}

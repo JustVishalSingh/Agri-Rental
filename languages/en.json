@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "home": "Home",
+    "equipment": "Equipment",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "rentEquipment": "Rent Equipment",
+    "myBookings": "My Bookings",
+    "nearbyStores": "Nearby Agriculture Stores",
+    "myOrders": "My Orders",
+    "profile": "Profile",
+    "language": "Language",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Rent Agriculture Equipment Easily",
+    "subtitle": "Tractors | Harvesters | Ploughs | Seeders",
+    "exploreBtn": "Explore Equipment"
+  },
+  "login": {
+    "title": "Welcome to AgriRent",
+    "subtitle": "Choose your login type to continue",
+    "userLogin": "Login as User",
+    "adminLogin": "Login as Admin",
+    "userDesc": "Access your dashboard, manage bookings, and rent equipment from local providers.",
+    "adminDesc": "Manage equipment inventory, monitor bookings, and oversee platform operations.",
+    "continueAsUser": "Continue as User",
+    "continueAsAdmin": "Continue as Admin",
+    "back": "Back",
+    "email": "Email Address",
+    "password": "Password",
+    "emailPlaceholder": "Enter your email address",
+    "passwordPlaceholder": "Enter your password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "loginBtn": "Login",
+    "noAccount": "Don't have an account?",
+    "registerLink": "Create Account"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "totalRentals": "Total Rentals",
+    "activeBookings": "Active Bookings",
+    "completedBookings": "Completed Bookings",
+    "recentBookings": "Recent Bookings",
+    "equipment": "Equipment",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "status": "Status",
+    "action": "Action",
+    "view": "View",
+    "bookNow": "Book Now"
+  },
+  "booking": {
+    "selectEquipment": "Select Equipment",
+    "selectLocation": "Select Location",
+    "selectDateTime": "Select Date & Time",
+    "confirmBooking": "Confirm Booking",
+    "thankYou": "Thank you for your booking.",
+    "connecting": "We are connecting you with a nearby equipment provider or driver from your locality.",
+    "contacted": "You will be contacted within a few minutes.",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "driverAssigned": "Driver Assigned",
+    "completed": "Completed"
+  },
+  "location": {
+    "state": "State",
+    "district": "District",
+    "village": "Village / City",
+    "available": "Equipment available in your area",
+    "unavailable": "Currently unavailable in your location."
+  },
+  "store": {
+    "nearbyStores": "Nearby Agriculture Stores",
+    "distance": "Distance",
+    "price": "Price",
+    "rating": "Rating",
+    "orderNow": "Order Now"
+  },
+  "order": {
+    "addToCart": "Add to Cart",
+    "checkout": "Checkout",
+    "confirmOrder": "Confirm Order",
+    "orderPlaced": "Your order has been placed successfully.",
+    "deliverSoon": "Our partner store will deliver your product soon."
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "manageEquipment": "Manage Equipment",
+    "addEquipment": "Add Equipment",
+    "manageUsers": "Manage Users",
+    "bookingRequests": "Booking Requests",
+    "storeProducts": "Store Products",
+    "orders": "Orders",
+    "reports": "Reports",
+    "totalEquipment": "Total Equipment",
+    "totalUsers": "Total Users",
+    "totalBookings": "Total Bookings",
+    "totalOrders": "Total Orders",
+    "revenue": "Revenue"
+  }
+}

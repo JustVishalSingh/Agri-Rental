@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n-title="hero.title">
+      AgriRent - Agriculture Equipment Rental
+    </title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <!-- Modern Responsive Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="fa-solid fa-tractor me-2"></i>AgriRent
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html" data-i18n="nav.home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="equipment.html"
+                data-i18n="nav.equipment"
+                >Equipment</a
+              >
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link" href="login.html" data-i18n="nav.login"
+                >Login</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#language-section">
+                <i class="fas fa-globe me-1"></i> Language
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="register.html" data-i18n="nav.register"
+                >Register</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Login Options -->
+    <section class="hero text-center text-white d-flex align-items-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold mb-4" data-i18n="hero.title">
+          Rent Agriculture Equipment Easily
+        </h1>
+        <p class="lead mb-5" data-i18n="hero.subtitle">
+          Tractors | Harvesters | Ploughs | Seeders
+        </p>
+
+        <!-- Login Options Cards -->
+        
+      </div>
+    </section>
+    <!-- Language Selector Section -->
+
+    <section id="language-section" class="py-5 bg-white">
+
+    <div class="container text-center">
+
+    <h3 class="mb-4">Select Your Language</h3>
+
+    <div class="language-slider-wrapper">
+
+    <button class="lang-arrow" onclick="scrollLanguages(-200)">
+    <i class="fas fa-chevron-left"></i>
+    </button>
+
+    <div class="language-slider" id="languageSlider">
+
+    <button class="lang-btn language-option" data-lang="en" style="background-color: #86968b">English</button>
+
+    <button class="lang-btn language-option" data-lang="hi">हिंदी</button>
+
+    <button class="lang-btn language-option" data-lang="pa">ਪੰਜਾਬੀ</button>
+
+    <button class="lang-btn language-option" data-lang="ta">தமிழ்</button>
+
+    <button class="lang-btn language-option" data-lang="te">తెలుగు</button>
+
+    <button class="lang-btn language-option" data-lang="kn">ಕನ್ನಡ</button>
+
+    <button class="lang-btn language-option" data-lang="mr">मराठी</button>
+
+    <button class="lang-btn language-option" data-lang="gu">ગુજરાતી</button>
+
+    <button class="lang-btn language-option" data-lang="bn">বাংলা</button>
+
+    <button class="lang-btn language-option" data-lang="ml">മലയാളം</button>
+
+    </div>
+
+    <button class="lang-arrow" onclick="scrollLanguages(200)">
+    <i class="fas fa-chevron-right"></i>
+    </button>
+
+    </div>
+
+    </div>
+
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <i class="fas fa-tools fa-3x text-success mb-3"></i>
+            <h5>Wide Range of Equipment</h5>
+            <p>
+              Access tractors, harvesters, and farming tools from trusted
+              providers.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <i class="fas fa-map-marker-alt fa-3x text-success mb-3"></i>
+            <h5>Location-Based Service</h5>
+            <p>
+              Find equipment available in your area with real-time availability.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <i class="fas fa-clock fa-3x text-success mb-3"></i>
+            <h5>Quick Booking</h5>
+            <p>
+              Book equipment instantly and get connected with local providers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h5>AgriRent</h5>
+            <p>
+              Your trusted partner for agriculture equipment rental. Quality
+              equipment at affordable prices.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="index.html"
+                  class="text-white text-decoration-none"
+                  data-i18n="nav.home"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="equipment.html"
+                  class="text-white text-decoration-none"
+                  data-i18n="nav.equipment"
+                  >Equipment</a
+                >
+              </li>
+              <li>
+                <a
+                  href="login.html"
+                  class="text-white text-decoration-none"
+                  data-i18n="nav.login"
+                  >Login</a
+                >
+              </li>
+              <li>
+                <a
+                  href="register.html"
+                  class="text-white text-decoration-none"
+                  data-i18n="nav.register"
+                  >Register</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h5>Contact Us</h5>
+            <p><i class="fas fa-phone me-2"></i>+91 12345 67890</p>
+            <p><i class="fas fa-envelope me-2"></i>support@agrirent.com</p>
+          </div>
+        </div>
+        <hr />
+        <div class="text-center">
+          <p>&copy; 2024 AgriRent. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/language.js"></script>
+  </body>
+</html>
